@@ -39,24 +39,6 @@ Bash
 python -m venv venv
 venv\Scripts\activate
 
-# macOS/Linux
-python3 -m venv venv
-source venv/bin/activate
-3. Install Dependencies
-Bash
-pip install streamlit PyPDF2 langchain-community langchain-text-splitters langchain-google-genai chromadb python-dotenv
-4. Environment Configuration
-Create a .env file in the root directory of your project to securely store your API credentials:
-
-Code snippet
-GOOGLE_API_KEY=your_actual_google_api_key_here
-⚠️ Security Note: In your app.py script, make sure to remove or update line 18 (os.environ['GOOGLE_API_KEY'] = "") so it safely reads from the .env file via load_dotenv() instead of hardcoding an empty string over it!
-
-🕹️ How to Run
-Launch the Streamlit application by running:
-
-Bash
-streamlit run app.py
 📖 Usage Guide
 Enter Your Query: Type your specific evaluation criteria into the main text input field (e.g., "Which company offers the best price for 500 units with a delivery date before next month?").
 
